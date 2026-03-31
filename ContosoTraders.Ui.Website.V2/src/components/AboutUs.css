@@ -1,0 +1,42 @@
+.about-us {
+  background-color: #1e2128;
+  color: #fff;
+  padding: 60px 0;
+}
+
+.about-us h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #61dafb;
+}
+
+.about-us h4 {
+  font-size: 1.3rem;
+  margin-top: 30px;
+  margin-bottom: 15px;
+  color: #61dafb;
+}
+
+.about-us p,
+.about-us li {
+  font-size: calc(10px + 1vmin);
+  line-height: 1.6;
+}
+
+.about-us .team-card {
+  background-color: #282c34;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.about-us .team-card h5 {
+  color: #61dafb;
+  margin-top: 10px;
+}
+
+.about-us .team-card p {
+  color: #ccc;
+  font-size: 0.95rem;
+}
